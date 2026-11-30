@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meal-log"
+version = "0.1.0"
+description = "Nutrition / meal-logging CLI tracker (Python stdlib only)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+meal-log = "meal_log.cli:main"
+
+[tool.setuptools]
+packages = ["meal_log"]
+
+[tool.setuptools.package-data]
+meal_log = ["data/*.json"]

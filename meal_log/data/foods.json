@@ -1,0 +1,506 @@
+{
+  "version": 1,
+  "source": "Approximate reference values modelled on USDA FoodData Central; calories computed with the Atwater factors (protein 4, carbs 4, fat 9 kcal/g). Not medical advice.",
+  "foods": [
+    {
+      "name": "Cooked white rice",
+      "category": "grains",
+      "per_100g": {
+        "calories_kcal": 126,
+        "protein_g": 2.7,
+        "carbs_g": 28.0,
+        "fat_g": 0.3
+      }
+    },
+    {
+      "name": "Cooked brown rice",
+      "category": "grains",
+      "per_100g": {
+        "calories_kcal": 110,
+        "protein_g": 2.6,
+        "carbs_g": 23.0,
+        "fat_g": 0.9
+      }
+    },
+    {
+      "name": "Instant noodles (cooked)",
+      "category": "grains",
+      "per_100g": {
+        "calories_kcal": 166,
+        "protein_g": 3.0,
+        "carbs_g": 25.0,
+        "fat_g": 6.0
+      }
+    },
+    {
+      "name": "Spaghetti (cooked)",
+      "category": "grains",
+      "per_100g": {
+        "calories_kcal": 155,
+        "protein_g": 5.8,
+        "carbs_g": 30.9,
+        "fat_g": 0.9
+      }
+    },
+    {
+      "name": "Oatmeal (cooked, water)",
+      "category": "grains",
+      "per_100g": {
+        "calories_kcal": 71,
+        "protein_g": 2.5,
+        "carbs_g": 12.0,
+        "fat_g": 1.4
+      }
+    },
+    {
+      "name": "White bread",
+      "category": "grains",
+      "per_100g": {
+        "calories_kcal": 261,
+        "protein_g": 8.9,
+        "carbs_g": 49.0,
+        "fat_g": 3.3
+      }
+    },
+    {
+      "name": "Whole wheat bread",
+      "category": "grains",
+      "per_100g": {
+        "calories_kcal": 247,
+        "protein_g": 13.0,
+        "carbs_g": 41.0,
+        "fat_g": 3.4
+      }
+    },
+    {
+      "name": "Corn tortilla",
+      "category": "grains",
+      "per_100g": {
+        "calories_kcal": 227,
+        "protein_g": 5.7,
+        "carbs_g": 44.6,
+        "fat_g": 2.9
+      }
+    },
+    {
+      "name": "Quinoa (cooked)",
+      "category": "grains",
+      "per_100g": {
+        "calories_kcal": 120,
+        "protein_g": 4.4,
+        "carbs_g": 21.3,
+        "fat_g": 1.9
+      }
+    },
+    {
+      "name": "Potato (boiled)",
+      "category": "grains",
+      "per_100g": {
+        "calories_kcal": 88,
+        "protein_g": 1.7,
+        "carbs_g": 20.1,
+        "fat_g": 0.1
+      }
+    },
+    {
+      "name": "Chicken breast (grilled)",
+      "category": "meat",
+      "per_100g": {
+        "calories_kcal": 156,
+        "protein_g": 31.0,
+        "carbs_g": 0.0,
+        "fat_g": 3.6
+      }
+    },
+    {
+      "name": "Beef sirloin (grilled)",
+      "category": "meat",
+      "per_100g": {
+        "calories_kcal": 179,
+        "protein_g": 29.0,
+        "carbs_g": 0.0,
+        "fat_g": 7.0
+      }
+    },
+    {
+      "name": "Ground beef 85/15 (cooked)",
+      "category": "meat",
+      "per_100g": {
+        "calories_kcal": 239,
+        "protein_g": 26.0,
+        "carbs_g": 0.0,
+        "fat_g": 15.0
+      }
+    },
+    {
+      "name": "Pork chop (grilled)",
+      "category": "meat",
+      "per_100g": {
+        "calories_kcal": 188,
+        "protein_g": 29.0,
+        "carbs_g": 0.0,
+        "fat_g": 8.0
+      }
+    },
+    {
+      "name": "Chicken thigh (roasted)",
+      "category": "meat",
+      "per_100g": {
+        "calories_kcal": 186,
+        "protein_g": 24.0,
+        "carbs_g": 0.0,
+        "fat_g": 10.0
+      }
+    },
+    {
+      "name": "Pork sausage (cooked)",
+      "category": "meat",
+      "per_100g": {
+        "calories_kcal": 303,
+        "protein_g": 14.0,
+        "carbs_g": 1.0,
+        "fat_g": 27.0
+      }
+    },
+    {
+      "name": "Bacon (cooked)",
+      "category": "meat",
+      "per_100g": {
+        "calories_kcal": 532,
+        "protein_g": 37.0,
+        "carbs_g": 1.4,
+        "fat_g": 42.0
+      }
+    },
+    {
+      "name": "Salmon fillet (cooked)",
+      "category": "fish",
+      "per_100g": {
+        "calories_kcal": 208,
+        "protein_g": 25.0,
+        "carbs_g": 0.0,
+        "fat_g": 12.0
+      }
+    },
+    {
+      "name": "Tuna (canned, water)",
+      "category": "fish",
+      "per_100g": {
+        "calories_kcal": 101,
+        "protein_g": 23.0,
+        "carbs_g": 0.0,
+        "fat_g": 1.0
+      }
+    },
+    {
+      "name": "Cod fillet (cooked)",
+      "category": "fish",
+      "per_100g": {
+        "calories_kcal": 99,
+        "protein_g": 23.0,
+        "carbs_g": 0.0,
+        "fat_g": 0.8
+      }
+    },
+    {
+      "name": "Shrimp (cooked)",
+      "category": "fish",
+      "per_100g": {
+        "calories_kcal": 100,
+        "protein_g": 24.0,
+        "carbs_g": 0.2,
+        "fat_g": 0.3
+      }
+    },
+    {
+      "name": "Egg (boiled)",
+      "category": "eggs_dairy",
+      "per_100g": {
+        "calories_kcal": 150,
+        "protein_g": 12.6,
+        "carbs_g": 1.1,
+        "fat_g": 10.6
+      }
+    },
+    {
+      "name": "Whole milk",
+      "category": "eggs_dairy",
+      "per_100g": {
+        "calories_kcal": 62,
+        "protein_g": 3.2,
+        "carbs_g": 4.8,
+        "fat_g": 3.3
+      }
+    },
+    {
+      "name": "Cheddar cheese",
+      "category": "eggs_dairy",
+      "per_100g": {
+        "calories_kcal": 397,
+        "protein_g": 25.0,
+        "carbs_g": 0.1,
+        "fat_g": 33.0
+      }
+    },
+    {
+      "name": "Greek yogurt (plain, nonfat)",
+      "category": "eggs_dairy",
+      "per_100g": {
+        "calories_kcal": 58,
+        "protein_g": 10.0,
+        "carbs_g": 3.6,
+        "fat_g": 0.4
+      }
+    },
+    {
+      "name": "Butter",
+      "category": "eggs_dairy",
+      "per_100g": {
+        "calories_kcal": 733,
+        "protein_g": 0.9,
+        "carbs_g": 0.1,
+        "fat_g": 81.0
+      }
+    },
+    {
+      "name": "Tofu (firm)",
+      "category": "eggs_dairy",
+      "per_100g": {
+        "calories_kcal": 83,
+        "protein_g": 8.0,
+        "carbs_g": 1.9,
+        "fat_g": 4.8
+      }
+    },
+    {
+      "name": "Broccoli (raw)",
+      "category": "vegetables",
+      "per_100g": {
+        "calories_kcal": 41,
+        "protein_g": 2.8,
+        "carbs_g": 6.6,
+        "fat_g": 0.4
+      }
+    },
+    {
+      "name": "Carrot (raw)",
+      "category": "vegetables",
+      "per_100g": {
+        "calories_kcal": 44,
+        "protein_g": 0.9,
+        "carbs_g": 9.6,
+        "fat_g": 0.2
+      }
+    },
+    {
+      "name": "Spinach (raw)",
+      "category": "vegetables",
+      "per_100g": {
+        "calories_kcal": 30,
+        "protein_g": 2.9,
+        "carbs_g": 3.6,
+        "fat_g": 0.4
+      }
+    },
+    {
+      "name": "Tomato (raw)",
+      "category": "vegetables",
+      "per_100g": {
+        "calories_kcal": 21,
+        "protein_g": 0.9,
+        "carbs_g": 3.9,
+        "fat_g": 0.2
+      }
+    },
+    {
+      "name": "Onion (raw)",
+      "category": "vegetables",
+      "per_100g": {
+        "calories_kcal": 42,
+        "protein_g": 1.1,
+        "carbs_g": 9.3,
+        "fat_g": 0.1
+      }
+    },
+    {
+      "name": "Cabbage (raw)",
+      "category": "vegetables",
+      "per_100g": {
+        "calories_kcal": 29,
+        "protein_g": 1.3,
+        "carbs_g": 5.8,
+        "fat_g": 0.1
+      }
+    },
+    {
+      "name": "Cucumber (raw)",
+      "category": "vegetables",
+      "per_100g": {
+        "calories_kcal": 18,
+        "protein_g": 0.7,
+        "carbs_g": 3.6,
+        "fat_g": 0.1
+      }
+    },
+    {
+      "name": "Banana",
+      "category": "fruit",
+      "per_100g": {
+        "calories_kcal": 98,
+        "protein_g": 1.1,
+        "carbs_g": 22.8,
+        "fat_g": 0.3
+      }
+    },
+    {
+      "name": "Apple",
+      "category": "fruit",
+      "per_100g": {
+        "calories_kcal": 58,
+        "protein_g": 0.3,
+        "carbs_g": 13.8,
+        "fat_g": 0.2
+      }
+    },
+    {
+      "name": "Orange",
+      "category": "fruit",
+      "per_100g": {
+        "calories_kcal": 52,
+        "protein_g": 0.9,
+        "carbs_g": 11.8,
+        "fat_g": 0.1
+      }
+    },
+    {
+      "name": "Avocado",
+      "category": "fruit",
+      "per_100g": {
+        "calories_kcal": 174,
+        "protein_g": 2.0,
+        "carbs_g": 8.5,
+        "fat_g": 14.7
+      }
+    },
+    {
+      "name": "Grapes",
+      "category": "fruit",
+      "per_100g": {
+        "calories_kcal": 77,
+        "protein_g": 0.7,
+        "carbs_g": 18.1,
+        "fat_g": 0.2
+      }
+    },
+    {
+      "name": "Mango",
+      "category": "fruit",
+      "per_100g": {
+        "calories_kcal": 67,
+        "protein_g": 0.8,
+        "carbs_g": 15.0,
+        "fat_g": 0.4
+      }
+    },
+    {
+      "name": "Orange juice",
+      "category": "drinks",
+      "per_100g": {
+        "calories_kcal": 46,
+        "protein_g": 0.7,
+        "carbs_g": 10.4,
+        "fat_g": 0.2
+      }
+    },
+    {
+      "name": "Cola",
+      "category": "drinks",
+      "per_100g": {
+        "calories_kcal": 42,
+        "protein_g": 0.0,
+        "carbs_g": 10.6,
+        "fat_g": 0.0
+      }
+    },
+    {
+      "name": "Black coffee",
+      "category": "drinks",
+      "per_100g": {
+        "calories_kcal": 0,
+        "protein_g": 0.0,
+        "carbs_g": 0.0,
+        "fat_g": 0.0
+      }
+    },
+    {
+      "name": "Green tea (unsweetened)",
+      "category": "drinks",
+      "per_100g": {
+        "calories_kcal": 0,
+        "protein_g": 0.0,
+        "carbs_g": 0.0,
+        "fat_g": 0.0
+      }
+    },
+    {
+      "name": "Potato chips",
+      "category": "snacks",
+      "per_100g": {
+        "calories_kcal": 551,
+        "protein_g": 6.0,
+        "carbs_g": 53.0,
+        "fat_g": 35.0
+      }
+    },
+    {
+      "name": "Dark chocolate 70%",
+      "category": "snacks",
+      "per_100g": {
+        "calories_kcal": 599,
+        "protein_g": 7.8,
+        "carbs_g": 46.0,
+        "fat_g": 42.6
+      }
+    },
+    {
+      "name": "Peanuts (roasted, salted)",
+      "category": "snacks",
+      "per_100g": {
+        "calories_kcal": 609,
+        "protein_g": 26.0,
+        "carbs_g": 16.0,
+        "fat_g": 49.0
+      }
+    },
+    {
+      "name": "Almonds (raw)",
+      "category": "snacks",
+      "per_100g": {
+        "calories_kcal": 620,
+        "protein_g": 21.2,
+        "carbs_g": 21.6,
+        "fat_g": 49.9
+      }
+    },
+    {
+      "name": "Popcorn (air-popped)",
+      "category": "snacks",
+      "per_100g": {
+        "calories_kcal": 403,
+        "protein_g": 12.9,
+        "carbs_g": 77.8,
+        "fat_g": 4.5
+      }
+    },
+    {
+      "name": "Granola",
+      "category": "snacks",
+      "per_100g": {
+        "calories_kcal": 476,
+        "protein_g": 10.0,
+        "carbs_g": 64.0,
+        "fat_g": 20.0
+      }
+    }
+  ]
+}
